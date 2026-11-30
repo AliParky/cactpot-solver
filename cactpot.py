@@ -147,6 +147,9 @@ def solve(board):
     if known_count >= 4:
         return pick_best_line(board)
 
+def line_expected_value_dp():
+    return
+
 def main():
     board = parse_board()
     print(solve(board))
