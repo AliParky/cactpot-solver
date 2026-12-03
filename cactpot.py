@@ -151,6 +151,9 @@ def line_expected_value_dp(board):
     # Dynamic Programming version of line_expected_value
     return
 
+def best_line_value_dp():
+    return
+
 def main():
     board = parse_board()
     print(solve(board))
