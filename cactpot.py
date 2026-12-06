@@ -150,6 +150,7 @@ def solve(board):
 def line_expected_value_dp(board, line_name):
     # Dynamic Programming version of line_expected_value
     line = LINES[line_name]
+    values = []
     return
 
 def best_line_value_dp():
