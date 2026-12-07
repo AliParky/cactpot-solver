@@ -151,6 +151,8 @@ def line_expected_value_dp(board, line_name):
     # Dynamic Programming version of line_expected_value
     line = LINES[line_name]
     values = []
+    for i in line:
+        values.append(board[i])
     return
 
 def best_line_value_dp():
