@@ -153,6 +153,7 @@ def line_expected_value_dp(board, line_name):
     values = []
     for i in line:
         values.append(board[i])
+    board_key = tuple(board)
     return
 
 def best_line_value_dp():
