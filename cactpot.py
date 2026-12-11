@@ -147,7 +147,7 @@ def solve(board):
     if known_count >= 4:
         return pick_best_line(board)
 
-def line_expected_value_dp(board, line_name):
+def line_expected_value_dp(board, line_name, memo):
     # Dynamic Programming version of line_expected_value
     line = LINES[line_name]
     values = []
