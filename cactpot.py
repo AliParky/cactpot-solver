@@ -149,6 +149,8 @@ def solve(board):
 
 def line_expected_value_dp(board, line_name, memo):
     # Dynamic Programming version of line_expected_value
+    if memo is None:
+        memo = {}
     line = LINES[line_name]
     values = []
     for i in line:
