@@ -157,6 +157,8 @@ def line_expected_value_dp(board, line_name, memo):
         values.append(board[i])
     board_key = tuple(board)
     cache_key = (board_key, line_name)
+    if cache_key in memo:
+        return memo[cache_key]
     return
 
 def best_line_value_dp():
