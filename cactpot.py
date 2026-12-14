@@ -159,6 +159,7 @@ def line_expected_value_dp(board, line_name, memo):
     cache_key = (board_key, line_name)
     if cache_key in memo:
         return memo[cache_key]
+    unknown_positions = []    
     return
 
 def best_line_value_dp():
