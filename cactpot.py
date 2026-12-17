@@ -160,6 +160,9 @@ def line_expected_value_dp(board, line_name, memo):
     if cache_key in memo:
         return memo[cache_key]
     unknown_positions = []
+    for i, value in enumerate(values):
+        if value is None:
+            unknown_positions.append(i)
     return
 
 def best_line_value_dp():
