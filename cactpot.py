@@ -164,6 +164,7 @@ def line_expected_value_dp(board, line_name, memo):
     for i, value in enumerate(values):
         if value is None:
             unknown_positions.append(i)
+    total_payout = 0
     return
 
 def best_line_value_dp():
