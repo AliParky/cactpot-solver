@@ -165,6 +165,7 @@ def line_expected_value_dp(board, line_name, memo):
         if value is None:
             unknown_positions.append(i)
     total_payout = 0
+    combinations = 0
     return
 
 def best_line_value_dp():
