@@ -166,6 +166,8 @@ def line_expected_value_dp(board, line_name, memo):
             unknown_positions.append(i)
     total_payout = 0
     combinations = 0
+    for combo in itertools.product(range(1, 10)):
+        print(combo)
     return
 
 def best_line_value_dp():
