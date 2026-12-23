@@ -168,6 +168,7 @@ def line_expected_value_dp(board, line_name, memo):
     combinations = 0
     for combo in itertools.product(range(1, 10)):
         print(combo)
+        filled = values[:]
         for pos, value in zip(unknown_positions, combo):
             print(pos, value)
             board[line[pos]] = value
