@@ -170,6 +170,7 @@ def line_expected_value_dp(board, line_name, memo):
         print(combo)
         for pos, value in zip(unknown_positions, combo):
             print(pos, value)
+            board[line[pos]] = value
     return
 
 def best_line_value_dp():
