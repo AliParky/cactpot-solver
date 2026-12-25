@@ -172,6 +172,7 @@ def line_expected_value_dp(board, line_name, memo):
         for pos, value in zip(unknown_positions, combo):
             print(pos, value)
             filled[pos] = value
+        total_payout += payout_by_sum.get(sum(filled), 0)
     return
 
 def best_line_value_dp():
