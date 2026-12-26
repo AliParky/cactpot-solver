@@ -173,6 +173,7 @@ def line_expected_value_dp(board, line_name, memo):
             print(pos, value)
             filled[pos] = value
         total_payout += payout_by_sum.get(sum(filled), 0)
+        combinations += 1
     return
 
 def best_line_value_dp():
