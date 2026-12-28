@@ -178,7 +178,7 @@ def line_expected_value_dp(board, line_name, memo):
     memo[cache_key] = result
     return result
 
-def best_line_value_dp():
+def best_line_value_dp(board):
     # Dynamic Programming version of best_line_value
     return
 
