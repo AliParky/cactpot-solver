@@ -183,6 +183,7 @@ def best_line_value_dp(board):
     best_value = 0
     for line_name in LINES:
         print(line_name)
+        expected_value = line_expected_value_dp(board, line_name)
     return
 
 def main():
