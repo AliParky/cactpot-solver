@@ -186,7 +186,7 @@ def best_line_value_dp(board):
         expected_value = line_expected_value_dp(board, line_name)
         if expected_value > best_value:
             best_value = expected_value
-    return
+    return best_value
 
 def main():
     board = parse_board()
