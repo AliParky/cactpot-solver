@@ -184,6 +184,8 @@ def best_line_value_dp(board):
     for line_name in LINES:
         print(line_name)
         expected_value = line_expected_value_dp(board, line_name)
+        if expected_value > best_value:
+            best_value = expected_value
     return
 
 def main():
