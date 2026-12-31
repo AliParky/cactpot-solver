@@ -180,6 +180,8 @@ def line_expected_value_dp(board, line_name, memo):
 
 def best_line_value_dp(board, memo):
     # Dynamic Programming version of best_line_value
+    if memo is None:
+        memo = {}
     best_value = 0
     for line_name in LINES:
         print(line_name)
