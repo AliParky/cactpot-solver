@@ -182,6 +182,7 @@ def best_line_value_dp(board, memo):
     # Dynamic Programming version of best_line_value
     if memo is None:
         memo = {}
+    board_key = tuple(board)
     best_value = 0
     for line_name in LINES:
         print(line_name)
